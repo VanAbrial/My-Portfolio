@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <title>Portfolio — Abrial Vanzilla</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Custom cursor (desktop only) -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Nav -->
+  <nav>
+    <div class="nav-logo">AV.</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-blob"></div>
+    <div class="hero-content">
+      <div class="hero-tag">Open to Collaborate 🚀</div>
+      <h1 class="hero-name">
+        Abrial<br><span>Vanzilla</span>
+      </h1>
+      <p class="hero-sub">
+        Pelajar <em>SMAN 2 Depok</em> yang passionate di bidang web development & coding. Lagi ngebangun hal-hal keren satu commit at a time.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Projects →</a>
+        <a href="#contact" class="btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-wrapper">
+        <div class="avatar-ring"></div>
+        <div class="avatar-ring2"></div>
+        <img class="avatar-img" src="myasuka.jpg" alt="Profile Photo" style="object-fit: cover;">
+        <div class="stat-badge b1">
+          <span class="num">3<sup>+</sup></span>
+          <span>Projects</span>
+        </div>
+        <div class="stat-badge b2">
+          <span class="num">16</span>
+          <span>y/o</span>
+        </div>
+        <div class="stat-badge b3">
+          <span class="num">SMAN</span>
+          <span>2 Depok</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="section-label">About Me</div>
+    <h2 class="section-title">Who Am I?</h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>Halo! Aku <strong>Abrial Vanzilla</strong>, pelajar kelas 10 di SMAN 2 Depok yang passionate banget sama dunia coding dan teknologi.</p>
+        <p>Aku percaya bahwa <strong>konsistensi dan semangat belajar</strong> adalah kunci — dan aku buktiin itu dengan terus ngoding dan bikin project meski masih SMA.</p>
+        <p>Impian aku kedepannya adalah kuliah di <strong>Fasilkom UI</strong> atau <strong>IPB</strong> jurusan Teknik Informatika, dan terus berkembang jadi programmer yang bisa bikin dampak nyata lewat teknologi. 🚀</p>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-item">
+          <div class="skill-icon">🌐</div>
+          <div class="skill-name">HTML & CSS</div>
+          <div class="skill-level"><div class="skill-level-bar" data-width="70"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">⚡</div>
+          <div class="skill-name">JavaScript</div>
+          <div class="skill-level"><div class="skill-level-bar" data-width="10"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">▲</div>
+          <div class="skill-name">Next.js</div>
+          <div class="skill-level"><div class="skill-level-bar" data-width="5"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">🐍</div>
+          <div class="skill-name">Python</div>
+          <div class="skill-level"><div class="skill-level-bar" data-width="15"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="projects-header">
+      <div>
+        <div class="section-label">My Work</div>
+        <h2 class="section-title">Latest Projects</h2>
+      </div>
+      <p class="section-desc">Some projects I've built, from personal to side projects.</p>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card p1 reveal">
+        <div class="project-thumb">
+          <span class="thumb-icon">⌨️</span>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="tag tag-green">HTML</span>
+            <span class="tag tag-yellow">CSS</span>
+            <span class="tag tag-red">JavaScript</span>
+          </div>
+          <div class="project-title">Calculator</div>
+          <p class="project-desc">Aplikasi kalkulator berbasis web menggunakan HTML, CSS, dan JavaScript untuk operasi matematika dasar.</p>
+          <div class="project-links">
+            <a href="https://my-calculator-lyart-rho.vercel.app/" class="project-link" target="_blank">↗ Live Demo</a>
+            <a href="https://github.com/VanAbrial/Calculator" class="project-link" target="_blank">⌥ GitHub</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card p2 reveal">
+        <div class="project-thumb">
+          <span class="thumb-icon">🎮</span>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="tag tag-green">HTML</span>
+            <span class="tag tag-yellow">CSS</span>
+            <span class="tag tag-red">JavaScript</span>
+          </div>
+          <div class="project-title">Tic Tac Toe</div>
+          <p class="project-desc">Game Tic Tac Toe berbasis web yang dibangun menggunakan HTML, CSS, dan JavaScript. Bisa dimainkan dua pemain secara bergantian.</p>
+          <div class="project-links">
+            <a href="https://tic-tac-toe-abrial-vanzillas-projects.vercel.app/" class="project-link" target="_blank">↗ Live Demo</a>
+            <a href="https://github.com/VanAbrial/TicTacToe" class="project-link" target="_blank">⌥ GitHub</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card p3 reveal">
+        <div class="project-thumb">
+          <span class="thumb-icon">💝</span>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="tag tag-green">Next.js</span>
+            <span class="tag tag-yellow">CSS</span>
+          </div>
+          <div class="project-title">Valentine's Day</div>
+          <p class="project-desc">Website Valentine's Day berbasis web dengan tampilan romantis menggunakan Next.js dan CSS.</p>
+          <div class="project-links">
+            <a href="https://valentine-days-beta.vercel.app/" class="project-link" target="_blank">↗ Live Demo</a>
+            <a href="https://github.com/VanAbrial/Valentine-Days" class="project-link" target="_blank">⌥ GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <div class="section-label">Journey</div>
+    <h2 class="section-title">My Journey</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-period">2025 — NOW</div>
+        <div class="timeline-title">Self-taught Developer</div>
+        <div class="timeline-org">Independent</div>
+        <p class="timeline-desc">Belajar web development secara otodidak, mulai dari HTML, CSS, JavaScript hingga Next.js. Membangun beberapa project pribadi yang sudah di-deploy secara online.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-period">2025</div>
+        <div class="timeline-title">Mulai Belajar Web Development</div>
+        <div class="timeline-org">Self-taught</div>
+        <p class="timeline-desc">Mulai serius belajar HTML, CSS, dan JavaScript secara otodidak. Berhasil menyelesaikan beberapa project pertama dan deploy ke Vercel.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-period">2025</div>
+        <div class="timeline-title">Mulai Belajar Next.js</div>
+        <div class="timeline-org">Self-taught</div>
+        <p class="timeline-desc">Mengembangkan skill ke framework Next.js dan berhasil membuat serta deploy project Valentine's Day sebagai project pertama menggunakan Next.js.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-period">2024</div>
+        <div class="timeline-title">Mulai Tertarik Dunia Coding</div>
+        <div class="timeline-org">Kelas 9 SMP</div>
+        <p class="timeline-desc">Mulai mengenal dan tertarik sama dunia coding sejak kelas 9. Dari sini tekad untuk jadi programmer makin kuat dan mulai belajar otodidak.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="contact-glow"></div>
+    <div class="reveal">
+      <div class="section-label" style="justify-content:center">Get In Touch</div>
+      <h2 class="contact-title">Let's <span>Connect!</span></h2>
+      <p class="contact-sub">Tertarik buat kolaborasi project atau sekedar ngobrol soal tech dan coding? Jangan ragu buat reach out ya!</p>
+      <div class="contact-links">
+        <a href="https://mail.google.com/mail/?view=cm&to=abrialvanzillaa@gmail.com" class="contact-link" target="_blank">📧 Email</a>
+        <a href="https://github.com/VanAbrial" class="contact-link" target="_blank">🐙 GitHub</a>
+        <a href="https://www.instagram.com/aelnnazlla?igsh=b3RtZHczMGd4eGFm" class="contact-link" target="_blank">📸 Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <span>© 2026 Abrial Vanzilla. Dibuat dengan ☕ & banyak begadang.</span>
+    <span>Designed & Built by Abrial Van</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
